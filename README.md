@@ -1,6 +1,6 @@
 ### ✨ About Me
 
-안녕하세요 백엔드 개발자 김태은입니다.
+안녕하세요 김태은입니다.
 
 ---
 ### 💻 Skills
@@ -19,4 +19,3 @@
 ### 📫 Contact
 
 > Email : kte02320@gmail.com<br>
-> Blog : -
